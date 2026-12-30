@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=fejan099&label=Profile%20views&color=0e75b6&style=flat" alt="fejan099" /> </p>
 
-- 🔭 I’m currently working on [SQL-Lab & BankPulse](https://github.com/fejan099/SQL-Lab)
+- 🔭 I’m currently working on [SQL-Lab](https://github.com/fejan099/SQL-Lab)
 
 - 🌱 I’m currently learning **Advanced SQL, DAX, Power BI and Statistical Analysis**
 
